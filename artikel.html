@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inspirasi & Artikel Lingkungan</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <style>
+    :root{ --brand:#16a34a; --ink:#0b1220 }
+    body{ font-family:'Poppins',sans-serif; background:#ecfdf5; color:var(--ink) }
+
+    /* HEADER W/ GRADIENT + WAVES */
+    .hero-lite{
+      padding:80px 16px; text-align:center; color:#fff;
+      background: radial-gradient(900px 500px at 10% 10%, rgba(255,255,255,.14), transparent 60%),
+                  linear-gradient(135deg,#22c55e,#38bdf8,#a78bfa);
+      position:relative; overflow:hidden;
+    }
+    .hero-lite .wave{
+      position:absolute; left:0; right:0; bottom:-1px; height:90px;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="%23ecfdf5" d="M0,64L80,58.7C160,53,320,43,480,42.7C640,43,800,53,960,58.7C1120,64,1280,64,1360,64L1440,64L1440,90L1360,90C1280,90,1120,90,960,90C800,90,640,90,480,90C320,90,160,90,80,90L0,90Z"/></svg>') no-repeat center/cover;
+    }
+    .chip{ background:#16a34a; color:#fff; border-radius:999px; padding:.35rem .7rem; font-size:.85rem; font-weight:600 }
+
+    /* REVEAL ANIMATION */
+    .reveal{ opacity:0; transform:translateY(24px); transition: all .7s ease }
+    .reveal.show{ opacity:1; transform:none }
+
+    /* CARDS */
+    .a-card{
+      border:0; border-radius:22px; overflow:hidden;
+      box-shadow:0 16px 40px rgba(16,24,40,.12);
+      background:#fff;
+    }
+    .a-card img{ width:100%; height:360px; object-fit:cover; }
+    .a-card .card-body{ padding:22px 22px 26px }
+
+    /* QUOTE STRIP */
+    .strip{
+      border-radius:20px;
+      background: linear-gradient(90deg,#a7f3d0,#93c5fd,#e9d5ff);
+      padding:18px 20px; font-weight:600;
+    }
+
+    footer{ background:#0b1220; color:#cbd5e1 }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="hero-lite">
+    <div class="container position-relative">
+      <span class="chip">#KeepItClean</span>
+      <h1 class="display-5 fw-bold mt-3" id="halo">Terima kasih sudah bergabung! 🌿</h1>
+      <p class="lead mb-0">Semangat kecilmu adalah pengaruh besar untuk bumi.</p>
+    </div>
+    <div class="wave"></div>
+  </header>
+
+  <main class="container py-5">
+
+    <!-- Quote -->
+    <div class="strip mb-4 reveal">
+      “Kita bukan mewarisi bumi dari leluhur—kita meminjamnya dari anak cucu.”
+    </div>
+
+    <!-- Carousel Foto Alam -->
+    <div id="alamCarousel" class="carousel slide mb-5 reveal" data-bs-ride="carousel">
+      <div class="carousel-inner rounded-4 shadow">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Hutan hijau">
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1496386261073-1d5f3dd83161?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Sungai jernih">
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Pantai bersih">
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Aksi bersih-bersih">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#alamCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Sebelumnya</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#alamCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Selanjutnya</span>
+      </button>
+    </div>
+
+    <!-- Artikel 1 -->
+    <div class="row g-4">
+      <div class="col-lg-6 reveal">
+        <div class="card a-card h-100">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80" alt="Kanopi hutan"/>
+          <div class="card-body">
+            <h3 class="h4 fw-bold">Buang Sampah Pada Tempatnya</h3>
+            <p class="mb-0">Sampah yang dibuang sembarangan menutup drainase, mencemari sungai, dan melukai satwa. Kebiasaan kecil seperti memilah organik & anorganik itu investasi besar untuk lingkungan sekitar.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal">
+        <div class="card a-card h-100">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80" alt="Daun hijau berembun"/>
+          <div class="card-body">
+            <h3 class="h4 fw-bold">Kurangi Plastik, Perbanyak Hijau</h3>
+            <p class="mb-0">Bawa tumbler, tas kain, dan wadah sendiri. Ajak temanmu ikutan. Tanam satu pohon—rawat bareng. Hijaukan rumah, hijaukan pikiran.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal">
+        <div class="card a-card h-100">
+          <img src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?auto=format&fit=crop&w=1600&q=80" alt="Komunitas bersih-bersih"/>
+          <div class="card-body">
+            <h3 class="h4 fw-bold">Aksi Kecil, Dampak Nyata</h3>
+            <p class="mb-0">Mulai dari hal simpel: bawa kantong sampah saat piknik, laporkan TPS liar, dan ikut kegiatan bersih-bersih tiap akhir pekan.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal">
+        <div class="card a-card h-100">
+          <img src="https://images.unsplash.com/photo-1493815793585-6f3f9a0f0b8b?auto=format&fit=crop&w=1600&q=80" alt="Sungai jernih di hutan"/>
+          <div class="card-body">
+            <h3 class="h4 fw-bold">Jaga Air, Jaga Hidup</h3>
+            <p class="mb-0">Air bersih adalah hak semua makhluk. Jangan buang limbah ke sungai; pakai sabun ramah lingkungan; hemat air saat mandi & mencuci.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-5 reveal">
+      <a href="index.html" class="btn btn-lg btn-success rounded-pill px-4">⬅️ Kembali ke Beranda</a>
+    </div>
+  </main>
+
+  <footer class="py-4 text-center">
+    © 2025 Gen-Z Peduli Alam — Bareng-bareng bikin bumi makin layak ditinggali 🌍
+  </footer>
+
+  <!-- jQuery + Bootstrap -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // personalisasi sapaan dari localStorage
+    (function(){
+      const nama = localStorage.getItem("genz_nama");
+      if(nama){
+        document.getElementById("halo").textContent = `Terima kasih sudah bergabung, ${nama}! 🌿`;
+      }
+    })();
+
+    // reveal on scroll
+    const obs = new IntersectionObserver(entries=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('show'); obs.unobserve(e.target); }
+      });
+    },{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+  </script>
+</body>
+</html>
